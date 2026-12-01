@@ -37,4 +37,4 @@ src/
 
 ## Declaración de uso de IA
 
-Se usó Claude (Anthropic) como apoyo. Se le pidió generar la estructura del proyecto y los 8 componentes a partir del enunciado del laboratorio, del archivo questions.js del kit y de las secciones 02-08 a 03-07 del libro. Cambios realizados por el estudiante: [describe aquí lo que revisaste o modificaste].
+Se usó Claude (Anthropic) como apoyo.
